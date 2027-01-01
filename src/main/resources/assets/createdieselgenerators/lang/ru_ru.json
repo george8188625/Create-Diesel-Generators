@@ -174,7 +174,7 @@
   "createdieselgenerators.tooltip.fuelSpeed": "Скорость: %1$s об/мин",
   "createdieselgenerators.tooltip.fuelStress": "Нагрузка: %1$s су",
   "createdieselgenerators.tooltip.holdForFuelStats": "Удерживайте [%1$s] для статистики топлива",
-  "createdieselgenerators.tooltip.keyAlt": "Alt",
+  "createdieselgenerators.tooltip.keyAlt": "Альт",
   "entity.createdieselgenerators.chemical_sprayer_projectile": "Снаряд химического распылителя",
   "fluid.createdieselgenerators.biodiesel": "Биодизель",
   "fluid.createdieselgenerators.black_cement": "Черный бетон",
@@ -284,5 +284,12 @@
   "mold.createdieselgenerators.bowl": "Форма для миски",
   "mold.createdieselgenerators.chain": "Форма для цепи",
   "mold.createdieselgenerators.lines": "Волнистая форма",
-  "sounds.createdieselgenerators.engine_normal": "Рев дизельного двигателя"
+  "sounds.createdieselgenerators.engine_normal": "Рев дизельного двигателя",
+  "createdieselgenerators.actionbar.distillation_controller.too_short": "Дистилляционная башня слишком короткая! Минимальная высота: %s",
+  "createdieselgenerators.hint.distiller_full.title": "Выход резервуара полный",
+  "block.createdieselgenerators.andesite_girder_strut": "Андесит Гирдер Струт",
+  "createdieselgenerators.hint.distiller_full": "Похоже, что эта дистилляционная башня имеет полный выходной бак. Убедитесь, что у каждого Tank достаточно места для выхода.",
+  "item.createdieselgenerators.lighter.tooltip.behaviour3": "Меняет _скин_ зажигалки.",
+  "createdieselgenerators.display_source.pumpjack_oil_amount": "Количество нефти",
+  "item.createdieselgenerators.lighter.tooltip.condition3": "Когда переименован."
 }
