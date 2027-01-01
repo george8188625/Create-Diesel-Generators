@@ -100,6 +100,13 @@ public class PoweredEngineShaftBlockEntity extends GeneratingKineticBlockEntity 
             movementDirection = 0;
             speed = 0;
             stressCapacity = 0;
+        } else if (removed) {
+            float maxSpeed = 0f;
+            for (Pair<BlockPos, Couple<Float>> engine : engines) {
+                if (engine.getSecond().getSecond() > maxSpeed)
+                    maxSpeed = engine.getSecond().getSecond();
+            }
+            this.speed = maxSpeed;
         }
         if (removed)
             reActivateSource = true;
@@ -149,11 +156,14 @@ public class PoweredEngineShaftBlockEntity extends GeneratingKineticBlockEntity 
 
     @Override
     public float calculateAddedStressCapacity() {
-        if(movementDirection == 0)
+        if (movementDirection == 0 || speed <= 0) {
+            this.lastCapacityProvided = 0;
             return 0;
-        float capacity = 0;
+        }
+        float totalCapacity = 0;
         for (Pair<BlockPos, Couple<Float>> engine : engines)
-            capacity += engine.getSecond().getFirst();
+            totalCapacity += engine.getSecond().getFirst() * engine.getSecond().getSecond();
+        float capacity = totalCapacity / speed;
         this.lastCapacityProvided = capacity;
         return capacity;
     }
